@@ -21,5 +21,5 @@ else()
 endif()
 
 set_and_check(concurrentqueue_c_api_INCLUDE_DIR "@PACKAGE_CMAKE_INSTALL_INCLUDEDIR@")
-set(concurrentqueue_c_api_LIBRARIES concurrentqueue::concurrentqueue_c_api)
-check_required_components(concurrentqueue_c_api)
+set(concurrentqueue_c_api_LIBRARIES @PROJECT_NAME@::@PROJECT_C_API@)
+check_required_components(@PROJECT_C_API@)
